@@ -20,19 +20,15 @@ Expertise in provisioning AWS cloud infrastructure via modular Terraform (IaC), 
 
 ---
 
-## KEY ACHIEVEMENTS 
-- Cut container image size by 65% and enabled automated probe-failure rollbacks with multi-stage GitHub 
-Actions CI/CD pipelines. 
-- Provisioned modular AWS VPC and Amazon EKS clusters with Terraform, and standardized multi-environment 
-deployments with Helm and Argo CD, backed by Prometheus/Grafana alerting. 
-- Reduced feature development time by 40% with a modular simulation framework built on ScriptableObjects and 
-dependency injection; cut feature effort by 25% with a reusable interaction component library. 
-- Optimized standalone VR applications to a stable 60 FPS and eliminated memory leaks on Meta Quest 2 using 
-runtime profiling tools.
+## Key Achievements
+- Cut container image size by 65% and enabled automated probe-failure rollbacks with multi-stage GitHub Actions CI/CD pipelines. 
+- Provisioned modular AWS VPC and Amazon EKS clusters with Terraform, and standardized multi-environment deployments with Helm and Argo CD, backed by Prometheus/Grafana alerting. 
+- Reduced feature development time by 40% with a modular simulation framework built on ScriptableObjects and dependency injection; cut feature effort by 25% with a reusable interaction component library. 
+- Optimized standalone VR applications to a stable 60 FPS and eliminated memory leaks on Meta Quest 2 using runtime profiling tools.
 
 ---
 
-## CORE COMPETENCIES 
+## Core Competencies
 AWS Cloud Infrastructure | Infrastructure as Code (Terraform) | Kubernetes and Amazon EKS | Helm | GitOps 
 (Argo CD) | CI/CD Pipelines (GitHub Actions) | Docker and Containerization | Monitoring and Observability | 
 Linux Systems | Operational Troubleshooting | System Performance Optimization | Modular Software 
@@ -41,6 +37,13 @@ Architecture
 ---
 
 ## 💼 Professional Systems Experience
+
+### DevOps & Cloud Engineer | (Tech Startup)         
+Apr 2026 – Present 
+Environment: AWS, Amazon EKS, Terraform, Helm, Argo CD, GitHub Actions, Prometheus, Grafana 
+- Cloud Infrastructure & Kubernetes (AWS EKS): Provisioned multi-AZ AWS infrastructure (custom VPC, public/private subnets, NAT gateways, and Amazon EKS clusters) using modular Terraform (IaC); enforced zero-trust pod communication via Kubernetes NetworkPolicies, resource quotas, and Ingress routing across staging and production namespaces. 
+- CI/CD & Declarative GitOps Automation: Architected multi-stage GitHub Actions pipelines executing code linting, automated testing, and optimized Docker builds (cutting container image footprint by 65%), paired with Helm charts and Argo CD for automated rollouts and health-probe failure rollbacks. 
+- Full-Stack Observability & Linux Operations: Deployed Prometheus and Grafana monitoring stacks with custom alerting rules for container crash-loops, node CPU/RAM limits, and ingress latency, troubleshooting runtime bottlenecks across Linux environments.
 
 ### Systems & Release Engineer | MeitY (Govt. of India Initiative)
 *Feb 2024 – Mar 2026*
