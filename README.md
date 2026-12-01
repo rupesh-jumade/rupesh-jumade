@@ -10,7 +10,7 @@ Expertise in provisioning AWS cloud infrastructure via modular Terraform (IaC), 
 
 ---
 
-## 🛠️ Technical Stack & Tooling
+## Technical Stack & Tooling
 
 - **Cloud & Infrastructure:** AWS (VPC, EC2, S3, IAM, Route 53, CloudWatch), Amazon EKS, Terraform (IaC)
 - **Containers & Orchestration:** Docker, Docker Compose, Kubernetes (Deployments, Services, Ingress, NetworkPolicies), Helm, kubectl
@@ -36,7 +36,7 @@ Architecture
 
 ---
 
-## 💼 Professional Systems Experience
+## Professional Systems Experience
 
 ### DevOps & Cloud Engineer | (Tech Startup)         
 Apr 2026 – Present 
@@ -75,7 +75,7 @@ Environment: AWS, Amazon EKS, Terraform, Helm, Argo CD, GitHub Actions, Promethe
 
 ---
 
-## 🎯 Target Focus
+## Target Focus
 
 **DevOps Engineering · Cloud Engineering · Site Reliability Engineering (SRE) · Platform Engineering**
 
