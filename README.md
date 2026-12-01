@@ -20,28 +20,23 @@ Expertise in provisioning AWS cloud infrastructure via modular Terraform (IaC), 
 
 ---
 
-## 🚀 Featured Infrastructure Projects
-
-### [End-to-End GitOps Cloud Platform on AWS EKS](https://github.com/rupesh-jumade/end-to-end-gitops-cloud-platform-aws-eks)
-> *Production-style cloud platform demonstrating Infrastructure as Code, declarative GitOps continuous delivery, and full-stack Kubernetes observability.*
-
-- **Infrastructure as Code:** Provisioned modular AWS VPC networking (public/private subnets, NAT gateways, route tables) and an Amazon EKS cluster with managed worker node groups using **Terraform**.
-- **Declarative GitOps Delivery:** Configured **Argo CD** for automated pull-based synchronization of Kubernetes manifests and parameter-driven **Helm** charts directly from Git.
-- **CI Automation:** Built automated **GitHub Actions** workflows executing linting, security scans, and multi-stage **Docker** image builds pushed to container registries.
-- **Observability & Monitoring:** Deployed cluster-wide **Prometheus** metrics collection and custom **Grafana** dashboards tracking pod CPU/memory utilization, ingress request latencies, and node resource thresholds.
-
-**Repository:** [https://github.com/rupesh-jumade/end-to-end-gitops-cloud-platform-aws-eks](https://github.com/rupesh-jumade/end-to-end-gitops-cloud-platform-aws-eks)
+## KEY ACHIEVEMENTS 
+- Cut container image size by 65% and enabled automated probe-failure rollbacks with multi-stage GitHub 
+Actions CI/CD pipelines. 
+- Provisioned modular AWS VPC and Amazon EKS clusters with Terraform, and standardized multi-environment 
+deployments with Helm and Argo CD, backed by Prometheus/Grafana alerting. 
+- Reduced feature development time by 40% with a modular simulation framework built on ScriptableObjects and 
+dependency injection; cut feature effort by 25% with a reusable interaction component library. 
+- Optimized standalone VR applications to a stable 60 FPS and eliminated memory leaks on Meta Quest 2 using 
+runtime profiling tools.
 
 ---
 
-### [Platform Demo Application — Kubernetes / CI/CD](https://github.com/rupesh-jumade/platform-demo-app)
-> *Microservices containerization and automated deployment pipeline demonstration.*
-
-- Packaged application runtimes using multi-stage **Docker** builds to minimize image surface area and build overhead.
-- Automated testing, linting, and container publishing using **GitHub Actions CI**.
-- Configured core Kubernetes deployment manifests, ClusterIP/NodePort services, and Ingress path routing.
-
-**Repository:** [https://github.com/rupesh-jumade/platform-demo-app](https://github.com/rupesh-jumade/platform-demo-app)
+## CORE COMPETENCIES 
+AWS Cloud Infrastructure | Infrastructure as Code (Terraform) | Kubernetes and Amazon EKS | Helm | GitOps 
+(Argo CD) | CI/CD Pipelines (GitHub Actions) | Docker and Containerization | Monitoring and Observability | 
+Linux Systems | Operational Troubleshooting | System Performance Optimization | Modular Software 
+Architecture
 
 ---
 
