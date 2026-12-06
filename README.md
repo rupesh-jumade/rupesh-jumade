@@ -38,13 +38,6 @@ Architecture
 
 ## Professional Systems Experience
 
-### DevOps & Cloud Engineer | (Tech Startup)         
-Apr 2026 – Present 
-Environment: AWS, Amazon EKS, Terraform, Helm, Argo CD, GitHub Actions, Prometheus, Grafana 
-- Cloud Infrastructure & Kubernetes (AWS EKS): Provisioned multi-AZ AWS infrastructure (custom VPC, public/private subnets, NAT gateways, and Amazon EKS clusters) using modular Terraform (IaC); enforced zero-trust pod communication via Kubernetes NetworkPolicies, resource quotas, and Ingress routing across staging and production namespaces. 
-- CI/CD & Declarative GitOps Automation: Architected multi-stage GitHub Actions pipelines executing code linting, automated testing, and optimized Docker builds (cutting container image footprint by 65%), paired with Helm charts and Argo CD for automated rollouts and health-probe failure rollbacks. 
-- Full-Stack Observability & Linux Operations: Deployed Prometheus and Grafana monitoring stacks with custom alerting rules for container crash-loops, node CPU/RAM limits, and ingress latency, troubleshooting runtime bottlenecks across Linux environments.
-
 ### Systems & Release Engineer | MeitY (Govt. of India Initiative)
 *Feb 2024 – Mar 2026*
 
