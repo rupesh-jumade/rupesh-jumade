@@ -10,6 +10,7 @@ platforms and automated delivery pipelines. Hands-on expertise in modular Terraf
 EKS, Docker optimization, Helm, GitHub Actions CI/CD and Argo CD GitOps. Experienced in multi-AZ networking, secure 
 workload isolation, automated deployment recovery and production observability using Prometheus, Grafana and 
 Alertmanager.
+
 ---
 
 ## Technical Stack & Tooling
